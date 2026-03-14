@@ -1,7 +1,7 @@
 
 body,input[type=button] {
-    font-family: 'Berlin Sans FB', Helvetica, Arial, sans-serif;
-    background-color: #c0c0ff;
+    font-family: 'Lucida Sans', Helvetica, Arial, sans-serif;
+    background-color: #e0e0ff;
     color: black;
 }
 table {
@@ -19,4 +19,12 @@ tr, td, th {
 }
 a {
     text-decoration: none;
+}
+
+#imgHolder {
+    text-align: center;
+}
+
+#imgHolder >  img {
+    border: 1px solid black;
 }
